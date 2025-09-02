@@ -1,0 +1,53 @@
+{
+    "framework": "FCSL_v2_time",
+    "client_model_name": "ResNet18ClientNetwork",
+    "server_model_name": "ResNet18ServerNetwork",
+    "complete_model_name": "ResNet18Complete",
+    "client_model_front_name": "ResNet18_PFSL_front",
+    "client_model_back_name": "ResNet18_PFSL_back",
+    "server_model_center_name": "ResNet18_PFSL_center",
+    "num_users": 100,
+    "type": "cifar10",
+    "num_dataclasses": 10,
+    "global_epochs": 20,
+    "local_epochs": {
+        "Merge": 42,
+        "General": 1
+    },
+    "batch_size": 128,
+    "lr": 0.01,
+    "momentum": 0.9,
+    "non_iid": {
+        "type": "dirichlet",
+        "dirichlet_beta": 0.5
+    },
+    "selection": {
+        "participation_rate": 0.7
+    },
+    "dp": {
+        "epsilon_max": 1.0,
+        "delta_s_size": 1.0,
+        "delta_s_dis": 0.1,
+        "delta_s_div": 0.1
+    },
+    "completion_times": [6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 17.0, 20.0, 22.0, 25.0, 27.0, 30.0, 33.0, 35.0, 37.0, 40.0],
+    "data_path": "./data",
+    "seed": 3407,
+    "device_computation_power": {
+        "typ1": 200.0,
+        "typ2": 150.0,
+        "typ3": 120.0,
+        "typ4": 100.0,
+        "typ5": 80.0,
+        "typ6": 70.0,
+        "typ7": 50.0,
+        "typ8": 30.0
+    },
+    "network_bandwidth": {
+        "typ1": 10.0,
+        "typ2": 8.0,
+        "typ3": 5.0,
+        "typ4": 3.0,
+        "typ5": 1.0
+    }
+}
